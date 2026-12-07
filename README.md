@@ -52,6 +52,18 @@ I am an AI Engineer focused on practical AI applications, document processing, a
 
 ---
 
+## 🎯 Current Focus
+
+```text
+🎓 Education     Artificial Intelligence and Data Science, Thuyloi University
+🤖 Focus         AI Engineering, Machine Learning, AI Agents
+🔬 Research      RAG, Document Processing, Vietnamese Handwriting Recognition
+🧩 Building      AI Agents, Knowledge Retrieval, and Automation Workflows
+💬 Ask me about  Python, FastAPI, PyTorch, LangChain, LangGraph, MCP
+```
+
+---
+
 ## 📫 Contact
 
 - **Email:** [nguyenhuyhoang7040@gmail.com](mailto:nguyenhuyhoang7040@gmail.com)
